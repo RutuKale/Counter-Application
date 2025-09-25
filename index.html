@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Counter Application</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#222831] text-[#EEEEEE] flex justify-center">
+    <div class="flex flex-col items-center m-30 w-xl bg-[#00ADB5] rounded-sm shadow-md hover:shadow-white">
+      <h1 class="font-bold text-4xl p-5">Counter Application</h1>
+
+      <div class="count">
+        <p class="font-bold text-5xl p-6" id="count">0</p>
+      </div>
+
+      <div>
+        <button class="p-2 m-3 text-xl border rounded-md bg-[#FF9F00] shadow-md hover:shadow-white" id="deBtn">Decrement</button>
+        <button class="p-2 m-3 text-xl border rounded-md bg-[#FF9F00] shadow-md hover:shadow-white" id="inBtn">Increment</button>
+        <button class="p-2 m-3 text-xl border rounded-md bg-green-500 shadow-md hover:shadow-white" id="resetBtn">Reset</button>
+      </div>
+
+      <div class="clicks m-3 p-2 mb-15">
+        <p class="font-bold text-2xl">Clicks on Decrement: <span id="deCount">0</span></p>
+        <p class="font-bold text-2xl">Clicks on Increment: <span id="inCount">0</span></p>
+      </div>
+    </div>
+
+    <script src="Index.js"></script>
+  </body>
+</html>
